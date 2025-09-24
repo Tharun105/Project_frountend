@@ -1,0 +1,67 @@
+.task-organization-container {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.calendar-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.react-calendar {
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.task-input input {
+  width: 70%;
+  padding: 8px;
+  margin-right: 10px;
+}
+
+.task-input button {
+  padding: 8px 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.progress-container {
+  margin: 20px 0;
+}
+
+.progress-bar {
+  width: 100%;
+  background: #eee;
+  border-radius: 10px;
+}
+
+.progress {
+  height: 20px;
+  background: #007bff;
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list li {
+  padding: 5px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+}
+
+.task-list li.completed {
+  text-decoration: line-through;
+  color: gray;
+}

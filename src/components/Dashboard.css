@@ -1,0 +1,162 @@
+/* ✅ General Styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.dashboard-container {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ✅ Glass Effect */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 800px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* ✅ Hero Section — now controlled via inline styles */
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.hero h3 {
+  font-size: 1.5em;
+}
+
+/* ✅ Buttons */
+.try-now-button,
+.explore-tools-button,
+.button-primary,
+.button-secondary {
+  display: inline-block;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  background: #6c63ff;
+  transition: all 0.3s ease-in-out;
+  margin-top: 15px;
+}
+
+.try-now-button:hover,
+.explore-tools-button:hover,
+.button-primary:hover {
+  background: #574dcf;
+  transform: translateY(-2px);
+}
+
+.button-secondary {
+  background: #007bff;
+}
+
+.button-secondary:hover {
+  background: #0056b3;
+}
+
+/* ✅ Task Organization & Tools */
+.task-organization,
+.tools-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.task-organization h2,
+.tools-section h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.task-organization p,
+.tools-section p {
+  font-size: 1.1em;
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+}
+
+/* ✅ Testimonials */
+.testimonials-section {
+  display: flex;
+  gap: 20px; /* space between cards */
+  flex-wrap: wrap; /* wrap cards on smaller screens */
+  justify-content: center; /* center cards horizontally */
+  padding: 20px 0;
+}
+
+.testimonials-section h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+}
+
+.testimonial-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 320px;
+}
+
+.testimonial-text {
+  font-style: italic;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+  .testimonial-author {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.star-rating {
+  color: #ffc107;
+}
+
+/* ✅ Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: white;
+}
+
+/* ✅ Responsive Enhancements */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero h3 {
+    font-size: 1.2rem;
+  }
+
+  .testimonial-card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex: 1 1 300px; /* base width 300px, flexible */
+    max-width: 300px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}

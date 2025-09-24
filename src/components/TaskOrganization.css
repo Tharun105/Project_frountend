@@ -1,0 +1,153 @@
+.task-organization-container {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+
+.react-calendar {
+  width: 100%;
+  max-width: 400px;
+  border: 2px solid #007bff;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #201b24; /* Keep your dark theme */
+  color: #ffffff; /* Add this to ensure white text is visible */
+}
+
+.react-calendar__tile {
+  text-align: center;
+  padding: 10px;
+  color: #ffffff; /* Add this to make day numbers readable */
+  background-color: transparent;
+}
+
+.react-calendar__month-view__days__day--weekend {
+  color: #ffcccb; /* Optional: Red for weekends */
+}
+
+.react-calendar__tile--active {
+  background-color: #007bff !important;
+  color: #ffffff !important; /* Ensures text stays visible on blue background */
+  border-radius: 5px;
+}
+
+.react-calendar__tile.highlighted-date {
+  background-color: rgba(0, 123, 255, 0.5);
+  color: #ffffff;
+  border-radius: 5px;
+}
+
+.task-count {
+  font-size: 0.7rem;
+  color: #fff; /* Show the task count clearly */
+  margin-top: 4px;
+}
+.react-calendar__tile:hover {
+  background-color: #333;
+  cursor: pointer;
+}
+
+/* Calendar navigation buttons and month name */
+.react-calendar__navigation {
+  background-color: transparent;
+  color: #ffffff; /* Make the month text visible */
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+/* Calendar navigation buttons (prev/next) */
+.react-calendar__navigation button {
+  color: #ffffff; /* Ensure arrow buttons are visible */
+  background: none;
+  border: none;
+  font-size: 1rem;
+}
+
+/* Weekday headers (e.g., Mon, Tue) */
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #ffffff; /* Visible on dark background */
+  background-color: #2c2c2c; /* Optional: slightly different shade */
+}
+
+.react-calendar__month-view__weekdays__weekday {
+  padding: 10px 0;
+}
+
+.task-input {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.task-input input {
+  width: 70%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.task-input button {
+  padding: 8px 12px;
+  background: #007bff;
+  color: rgb(22, 13, 13);
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.progress-container {
+  margin: 20px 0;
+}
+
+.progress-bar {
+  width: 100%;
+  background: #0c0a0a;
+  border-radius: 10px;
+}
+
+.progress {
+  height: 20px;
+  background: #007bff;
+  color: rgb(20, 13, 13);
+  text-align: center;
+  border-radius: 10px;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list li {
+  padding: 5px;
+  border-bottom: 1px solid #141111;
+  display: flex;
+  align-items: center;
+}
+
+.task-list li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li {
+  padding: 5px;
+}
+
+input[type="checkbox"] {
+  margin-right: 10px;
+}
+.view-all-button {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
